@@ -1,0 +1,30 @@
+# dependencies
+node_modules/
+
+# build
+dist/
+
+# env files
+.env
+.env.local
+.env.production
+.env.development
+
+# logs
+*.log
+
+# editor
+.vscode/
+.idea/
+.DS_Store
+*.swp
+
+# cache
+.vite/
+
+# typescript
+*.tsbuildinfo
+
+# temp
+tmp/
+temp/
